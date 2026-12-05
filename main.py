@@ -2,7 +2,7 @@
 
 The entry image is pre-rendered and stored in this repository as
 entry.png (a 1024x1024 newspaper front page summing up Sunday
-6 December 2026, 215,815 bytes). This program copies it, byte for
+6 December 2026, 216,732 bytes). This program copies it, byte for
 byte, to the output path the grader reads.
 
 Standard library only. Deterministic: two runs write identical
